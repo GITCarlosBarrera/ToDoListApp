@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">ToDoListApp</string>
+    <string name="app_title">To-Do List</string>
+    <string name="task_title">Title</string>
+    <string name="task_description">Description</string>
+    <string name="add_task">Add task</string>
+</resources>
